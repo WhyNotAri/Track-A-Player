@@ -1,10 +1,10 @@
 name: Track-A-Player
-version: 1.0.0
+version: 1.0.1
 main: com.ari.myplugin.Main
 description: Track a player with a compass using a command
 author: WhyNotAri
 website: https://papermc.io
-api-version: '26.1.2'
+api-version: '26.3'
 
 commands:
   track:
